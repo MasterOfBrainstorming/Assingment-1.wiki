@@ -15,8 +15,8 @@
 * 15. Häkki ei kuluta sähköä liikaa
 * 16. Tuotteen asennus/käyttöohjeet ovat yksinkertaiset
 * 17. Tuotteelle asiakaspalvelu/tekninen tuki
-* 18. 
-* 19. 
+* 18. Tuotteelle erilinen asennuspalvelu
+* 19. Tuote on tilattavissa verkosta
 * 20. 
 * 21. 
 * 22. 
