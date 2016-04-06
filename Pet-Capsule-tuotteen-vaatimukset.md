@@ -17,7 +17,7 @@
 * 17. Tuotteelle asiakaspalvelu/tekninen tuki
 * 18. Tuotteelle erilinen asennuspalvelu
 * 19. Tuote on tilattavissa verkosta
-* 20. 
+* 20. Tuote voidaan jälleenmyydä
 * 21. 
 * 22. 
 * 23. 
