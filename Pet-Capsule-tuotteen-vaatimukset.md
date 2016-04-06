@@ -1,6 +1,6 @@
 * 1. Nopea sovellus/sivu joka latautuu max 2sec
 * 2. Kevyt laitteelle millä sitä käytetään
-* 3. Helppo käyttää (Kaiken ikäisille)
+* 3. Helppo käyttöinen ja yksinkertainen sovellus (Kaiken ikäisille)
 * 4. Toimii jokaisella laiteella (IOS, Android, Windows/Linux)
 * 5. Nettiyhteys
 * 6. Kuvien ottaminen eläimestä
