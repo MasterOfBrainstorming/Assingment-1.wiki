@@ -18,8 +18,8 @@
 * 18. Tuotteelle erilinen asennuspalvelu
 * 19. Tuote on tilattavissa verkosta
 * 20. Tuote voidaan jälleenmyydä
-* 21. 
-* 22. 
-* 23. 
-* 24. 
-* 25. 
+* 21. Tuotteelle on takuuhuolto tuotteen takuuajan
+* 22. Sovellus on ladattavissa virusvapaasta ympäristöstä
+* 23. Sovellus ei vaadi pankkikorttia
+* 24. Käyttäjätili on suojattu
+* 25. Salasana/käyttäjätunnus/sähköposti voidaan palauttaa/vaihtaa
