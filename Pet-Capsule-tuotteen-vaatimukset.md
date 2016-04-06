@@ -1,0 +1,25 @@
+* 1. Nopea sovellus/sivu joka latautuu max 2sec
+* 2. Kevyt laitteelle millä sitä käytetään
+* 3. Helppo käyttää (Kaiken ikäisille)
+* 4. Toimii jokaisella laiteella (IOS, Android, Windows/Linux)
+* 5. Nettiyhteys
+* 6. Kuvien ottaminen eläimestä
+* 7. Videoleikkeiden ottaminen eläimestä
+* 8. Videopuhelu reaaliajassa eläimen kanssa
+* 9. Tietoturvallinen käyttäjälle
+* 10. Lisäpalveluiden tilaaminen
+* 11. 
+* 12. 
+* 13. 
+* 14. 
+* 15. 
+* 16. 
+* 17. 
+* 18. 
+* 19. 
+* 20. 
+* 21. 
+* 22. 
+* 23. 
+* 24. 
+* 25. 
