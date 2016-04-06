@@ -8,9 +8,9 @@
 * 8. Videopuhelu reaaliajassa eläimen kanssa
 * 9. Tietoturvallinen käyttäjälle
 * 10. Lisäpalveluiden tilaaminen
-* 11. 
-* 12. 
-* 13. 
+* 11. Takuu 1-3 vuotta
+* 12. Häkki kestää normaalia käyttöä
+* 13. Häkki on helppo siivota
 * 14. 
 * 15. 
 * 16. 
