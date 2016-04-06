@@ -11,10 +11,10 @@
 * 11. Takuu 1-3 vuotta
 * 12. Häkki kestää normaalia käyttöä
 * 13. Häkki on helppo siivota
-* 14. 
-* 15. 
-* 16. 
-* 17. 
+* 14. Häkki on kevyt
+* 15. Häkki ei kuluta sähköä liikaa
+* 16. Tuotteen asennus/käyttöohjeet ovat yksinkertaiset
+* 17. Tuotteelle asiakaspalvelu/tekninen tuki
 * 18. 
 * 19. 
 * 20. 
